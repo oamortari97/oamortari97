@@ -1,16 +1,30 @@
-## Hi there 👋
+# 👋 Hello, I'm oamortari97!
 
-<!--
-**oamortari97/oamortari97** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Software Developer** passionate about building innovative solutions and exploring the boundaries of technology.  
+My journey has taken me through a diverse stack, from backend frameworks to frontend tools, and even mobile development for impactful healthcare applications.
 
-Here are some ideas to get you started:
+## 🚀 Skills & Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Backend:** Laravel, CodeIgniter 4, Node.js, Java
+- **Frontend:** Vue.js
+- **Databases:** MySQL, SQL Server, PostgreSQL
+- **DevOps:** Docker
+
+## 🏆 Professional Highlights
+
+- Developed a robust mobile app for **telehealth**, helping bridge the gap between patients and healthcare professionals.
+
+## 🎸 About Me
+
+- Always eager to learn and embrace new challenges—especially in the world of **AI** and technological innovation.
+- Music lover & guitarist!  
+- I thrive on creativity, problem-solving, and sharing knowledge.
+
+## 🌐 Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/oamortari) 
+
+---
+
+> 💡 “Technology is best when it brings people together.”  
+> — Passionate about making a positive impact through code.
